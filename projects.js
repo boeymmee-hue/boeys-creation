@@ -1,6 +1,19 @@
 'use strict';
-// Broadcast and event work is credited without previews in index.html.
 const PROJECTS = [
+  {
+    "id": "half-moon",
+    "title": "RTHK drama Half Moon and You",
+    "category": "film",
+    "label": "Drama",
+    "role": "Editor & DIT",
+    "description": "Drama editing and digital imaging technician work.",
+    "drive": "1ABWjJDc-4Siwv0mspxxDp3fwpXrXTxu0",
+    "format": "16:9",
+    "tags": [
+      "Editor",
+      "DIT"
+    ]
+  },
   {
     "id": "toothbrush",
     "title": "Toothbrush",
@@ -93,7 +106,7 @@ const PROJECTS = [
   },
   {
     "id": "reel-192",
-    "title": "Social short / 192K",
+    "title": "Instagram reel",
     "category": "social",
     "label": "Instagram short",
     "role": "Short-form content",
@@ -104,11 +117,12 @@ const PROJECTS = [
       "Instagram",
       "Short form",
       "192K recorded views"
-    ]
+    ],
+    "poster": "reel-192.jpg"
   },
   {
     "id": "reel-154",
-    "title": "Social short / 154K",
+    "title": "Instagram reel",
     "category": "social",
     "label": "Instagram short",
     "role": "Short-form content",
@@ -119,26 +133,12 @@ const PROJECTS = [
       "Instagram",
       "Short form",
       "154K recorded views"
-    ]
-  },
-  {
-    "id": "reel-101",
-    "title": "Social short / 101K",
-    "category": "social",
-    "label": "Instagram short",
-    "role": "Short-form content",
-    "description": "A selected Instagram reel. The supplied portfolio recorded 101K views for this piece.",
-    "reel": "DZy1EYRPyi5",
-    "format": "9:16",
-    "tags": [
-      "Instagram",
-      "Short form",
-      "101K recorded views"
-    ]
+    ],
+    "poster": "reel-154.jpg"
   },
   {
     "id": "reel-107",
-    "title": "Social short / 107K",
+    "title": "Instagram reel",
     "category": "social",
     "label": "Instagram short",
     "role": "Short-form content",
@@ -149,6 +149,7 @@ const PROJECTS = [
       "Instagram",
       "Short form",
       "107K recorded views"
-    ]
+    ],
+    "poster": "reel-107.jpg"
   }
 ];

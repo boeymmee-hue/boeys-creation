@@ -25,3 +25,7 @@ Project data is in projects.js. Broadcast and event work copy, the PonderTogethe
 ## Platform labels
 
 The interface is English-only. Company credits and software vendor names are omitted. Social cards use platform icons and documented view counts. Instagram figures refer to individual reels; the YouTube card explicitly identifies the 3M+ figure as channel-wide, not a single-video count. Source media and third-party embedded players may retain original language and credits.
+
+## Editing-led update
+
+The first screening and first film card are RTHK drama Half Moon and You (Editor and DIT). Broadcast references are direct text links for Fairchild Radio, live TV and a youth singing competition, without embedded previews. Supplied video samples retain original credits and language. PonderTogether is categorized as AI-assisted website building. Social covers use actual artwork from the linked reels; view counts remain small labels. A currently unavailable Instagram reel is excluded from the viewing selection. There is no claim that the selected reels represent all work produced. Aggregate figures and campaign details are placed inside an initially collapsed results disclosure.
