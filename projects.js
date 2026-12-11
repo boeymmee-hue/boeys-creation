@@ -1,5 +1,5 @@
 'use strict';
-// Fairchild Radio work is credited without previews in index.html.
+// Broadcast and event work is credited without previews in index.html.
 const PROJECTS = [
   {
     "id": "toothbrush",
@@ -37,7 +37,7 @@ const PROJECTS = [
     "category": "ai",
     "label": "AI film",
     "role": "Creation & generation",
-    "description": "An AI film created for the Higgsfield Global Film Festival. A selection from the AI creation and generation portfolio.",
+    "description": "An experimental AI film from the creation and generation collection.",
     "drive": "1aeFphmSHURXkQl9mZLbynS3ZlRfY840C",
     "format": "16:9",
     "tags": [
